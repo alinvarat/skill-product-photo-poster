@@ -1,6 +1,6 @@
 ---
 name: product-photo-poster
-description: Build a PULSE product-photo poster with Thai text and logo. Square 1:1 by default; no video or carousel.
+description: Build a PULSE product-photo poster with Thai text and logo. Square 1:1 by default; no video or carousel. Not for logos (logo-design) or web pages.
 ---
 
 # Product photo poster
